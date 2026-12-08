@@ -5,6 +5,8 @@ I build backend services: REST APIs, database design and getting things running 
 
 Currently looking for a **backend, data or AI internship**.
 
+**Portfolio:** [zekeriya.zekc.workers.dev](https://zekeriya.zekc.workers.dev)
+
 **Projects**
 
 - **[MoneyPilot](https://github.com/zekeriyacindemir/MoneyPilot)**: personal finance app. NestJS + Prisma + PostgreSQL API, Next.js front end, JWT auth with refresh tokens, 90 Jest unit and e2e tests, GitHub Actions CI, Docker.
