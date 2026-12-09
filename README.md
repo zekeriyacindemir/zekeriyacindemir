@@ -1,6 +1,6 @@
 ### Hi, I'm Zekeriya
 
-Computer Engineering student at Süleyman Demirel University (Isparta, Türkiye).
+I'm a Computer Engineer.
 I build backend services: REST APIs, database design and getting things running in Docker. On the data side, I work with Python, Pandas and Scikit-learn on data cleaning, preprocessing and training machine learning models.
 
 Currently looking for a **backend, data or AI internship**.
